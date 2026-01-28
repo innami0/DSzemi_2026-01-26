@@ -1,0 +1,26 @@
+# --- 指定のフォルダを無視 ---
+00_Assets/
+
+# --- Pythonの一時ファイル・キャッシュ ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- 仮想環境 (uv create で作られるフォルダ) ---
+.venv/
+venv/
+env/
+
+# --- OSの自動生成ファイル ---
+.DS_Store
+Thumbs.db
+
+# --- 前回のコードで使用した一時フォルダなど ---
+temp_raw/
+downloads/
+
+# --- ルートに誤って保存された場合の巨大ファイル除外 ---
+*.wav
+*.mp3
+*.npy
